@@ -51,7 +51,7 @@ export const teekConfig = defineTeekConfig({
     // 社交信息配置
     social: [
         {
-        icon: "icon-github",
+        icon: "simple-icons:github",
         name: "GitHub",
         link: "https://github.com/AstideLabs/WSMCS_Docs`",
         },

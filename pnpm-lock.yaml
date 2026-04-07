@@ -7,6 +7,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      '@iconify-json/simple-icons':
+        specifier: ^1.2.77
+        version: 1.2.77
     devDependencies:
       pnpm:
         specifier: ^10.33.0
