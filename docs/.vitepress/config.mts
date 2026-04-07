@@ -1,13 +1,14 @@
 import { defineConfig } from "vitepress";
+import { teekConfig } from "./teekConfig.mts";
 import { defineTeekConfig } from "vitepress-theme-teek/config";
 
-// Teek 主题配置
-const teekConfig = defineTeekConfig({});
+
 
 
 // VitePress 配置
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
+  extends: teekConfig, // 注册 Teek 主题配置
   title: "WSMCS Docs",
   description: "繁星之望 Minecraft 服务器文档",
   themeConfig: {
