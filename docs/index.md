@@ -4,22 +4,24 @@ layout: home
 
 hero:
   name: "WSMCS Docs"
-  text: "繁星之望 Minecraft 服务器文档"
-  tagline: My great project tagline
+  text: 
+  tagline: 繁星之望 Minecraft 服务器文档
   actions:
     - theme: brand
-      text: Markdown Examples
+      text: 开始
       link: /markdown-examples
     - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: 服务器官网
+      link: https://www.wsmcs.top/
 
-features:
+  features:
   - title: Feature A
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
   - title: Feature B
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
   - title: Feature C
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
+
+
 ---
 
